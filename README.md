@@ -1,4 +1,4 @@
-# [Derrick Cross]
+# Derrick Cross
 
 Independent researcher working on agents in game-theoretic settings, systematic ideation, and evolutionary algorithms.
 
